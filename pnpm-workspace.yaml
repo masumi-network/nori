@@ -3,3 +3,9 @@ packages:
 
 onlyBuiltDependencies:
   - "@masumi-network/pi-sokosumi"
+
+overrides:
+  "fast-xml-parser@5": "5.12.1"
+  "protobufjs@7": "7.6.6"
+  "zod@4": "4.6.6"
+  "ws@8": "8.23.0"
